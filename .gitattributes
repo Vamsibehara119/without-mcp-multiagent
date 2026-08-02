@@ -1,0 +1,15 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+# ----------------------------
+# Virtual Environments
+# ----------------------------
+env/
+venv/
+ENV/
+.venv/
+
+# ----------------------------
+# Environment Variables
+# ----------------------------
+.env
+.env.*
